@@ -1,0 +1,298 @@
+{
+//ItW Items 52xx code
+	Draining Dagger, 
+	Map Vestigial, 
+	"Noble’s Signet": {
+      "Id": 5202,
+      "Type": "Small",
+      "Tier": "Quest",
+      "Keywords": [
+        "Artifact",
+		"Brilliance",
+      ],
+	  "Card": "i02 ItW",
+      "DisplayName": "Noble’s Signet"
+	},
+	White Bangle, 
+	"Archivist’s Circlet": {
+      "Id": 5204,
+      "Type": "Head",
+      "Tier": "Quest",
+      "Keywords": [
+		"Brilliance"
+      ],
+	  "Card": "i04 ItW",
+      "DisplayName": "Archivist’s Circlet"
+	},
+	Ceremonial Fur Cap, 
+	Fashionable Circlet, 
+	Exquisite Regalia, 
+	Formal Robe,
+	Elegant Shoes
+// Into the Whitewell Action Cards	
+    "i02 ItW": {
+      "Front": {
+        "Name": "Enhance Divinum",
+		"Sun": 1,
+        "Moon": 1,
+        "Type": "Reaction",
+        "Category": "Support",
+        "Keywords": [
+          "Spell"
+        ],
+        "Requires": [
+          "Nobel's Signet"
+        ],
+        "Condition": "During a DIV Roll",
+        "Target": "Self or PM in R2",
+        "Text": [
+          "You gain 1{terror}. Targer rolls an additional D6 DIV die."
+        ]
+      },
+      "Back": {
+        "Sun": 2,
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
+      }
+    },
+    "i04 ItW": {
+      "Front": {
+        "Name": "Mind Shield",
+        "Sun": 1,
+        "Moon": 1,
+        "Type": "Reaction",
+        "Category": "Defensive",
+        "Requires": [
+          "Archivist's Circlet"
+        ],
+        "Condition": "Against [Attack]",
+        "Target": "Self",
+        "Roll": {
+          "ATT": [
+            "INT"
+          ],
+		  "Difficulty": 9,
+          "Successes": {
+            "1": "Prevent {successes}{terror}.",
+          }
+        }
+      },
+      "Back": {
+        "Moon": 1,
+        "Note": "Anytime: Pay 1{fate} to refresh this card"
+      }
+    },
+	AoH Items 24xx code
+	"Black Longsword": {
+      "Id": 2401,
+      "Type": "Hand",
+      "Tier": "Quest",
+      "Keywords": [
+        "Melee"
+      ],
+      "Card": "i01 AoH",
+      "Passive": "During your [Attack]: Add 3{damage}",
+      "DisplayName": "Black Longsword"
+    },	
+	"Brill Shield": {
+      "Id": 2402,
+      "Type": "Hand",
+      "Tier": "Quest",
+	  "Passive": "1{armor}",
+      "Keywords": [
+        "Armor"
+      ],
+      "Card": "i02 AoH",
+      "DisplayName": "Brill Shield"
+    },
+	"Dwergen Scalemail": {
+      "Id": 2403,
+      "Type": "Chest",
+      "Tier": "Quest",
+      "Passive": "3{armor}",
+      "Keywords": [
+        "Armor"
+      ],
+      "DisplayName": "Dwergen Scalemail"
+    },
+	"Faderay's Sting": {
+      "Id": 2404,
+      "Type": "Hand",
+      "Tier": "Quest",
+      "Keywords": [
+        "Melee",
+		"Poison"
+      ],
+      "Card": "i04 AoH",
+      "Passive": "During your [Attack]: Add 1{damage}",
+      "DisplayName": "Faderay's Sting"
+    },
+    "Sky Orb": {
+	  "Id": 2405,
+      "Type": "Hand",
+	  "Tier": "Quest",
+      "Keywords": [
+        "Artifact"
+      ],
+      "Effect": "Swap places with a Creature within R4.",
+      "DisplayName": "Sky Orb",
+    },	
+    "Taskmaster's Spike": {
+      "Id": 2406,
+      "Type": "Hand",
+      "Tier": "Quest",
+      "Keywords": [
+        "Brilliance"
+      ],
+      "Card": "i05 AoH",
+      "Passive": "During your [Spell] [Attack]: Add 2{damage}",
+      "DisplayName": "Taskmaster's Spike"
+	},
+	"“Lifesaving” Talisman": {
+      "Id": 2407,
+      "Type": "Small",
+      "Tier": "Quest",
+      "DisplayName": "“Lifesaving” Talisman"
+	},
+    "Pliant Sprout": {
+      "Id": 2408,
+      "Type": "Small",
+      "Tier": "Quest",
+      ],
+      "Effect": "Pull anyone in R4 by 3",
+      "DisplayName": "Pliant Sprout"
+    },	 
+	"Stiff Sprout": {
+      "Id": 2409,
+      "Type": "Small",
+      "Tier": "Quest",
+      ],
+      "Effect": "Push anyone in R4 by 3",
+      "DisplayName": "Stiff Sprout"
+    },
+    "Damaged Blackhelm": {
+      "Id": 2410,
+      "Type": "Head",
+      "Tier": "Quest",
+      "Keywords": [
+        "Intimidation"
+      ],
+      "DisplayName": "Damaged Blackhelm"
+	Mining Kettle Hat, 
+// Ashes of Heaven Action Cards	
+    "i01 AoH": {
+      "Front": {
+        "Name": "Sinister Slash	",
+        "Sun": 3,
+        "Type": "Action",
+        "Category": "Offensive",
+		"Keywords": [
+          "Attack"
+		],
+        "Requires": [
+          "Black Longsword"
+        ],
+        "Target": "1 in R2",
+        "Roll": {
+          "ATT": [
+            "STR"
+          ],
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Intimidation",
+				"Leadership"
+              ]
+            }
+          ],
+          "Successes": {
+            "3": "Deal ({successes}+2){damage},"
+			"1": "Deal {successes}{damage}."
+          }
+        }
+      },
+      "Back": {
+        "Sun": 2,
+      }
+    },
+    "i02 AoH": {
+      "Front": {
+        "Name": "Brill-infused Block",
+        "Sun": 3,
+        "Type": "Reaction",
+        "Category": "Defensive",
+        "Requires": [
+          "Brill Shield"
+        ],
+        "Condition": "Against [Melee] or [Ranged]",
+        "Target": "Self",
+        "Roll": {
+          "ATT": [
+            "STR"
+          ],
+		   "DIV": true,
+          "Successes": {
+            "3": "Prevent {div} or {successes}{damage},",
+            "1": "Prevent {successes}{damage}"
+          }
+        }
+      },
+      "Back": {
+        "Sun": 1,
+        "Note": "Anytime: Pay 1 {fate} to refresh this card"
+      }
+	"i05 AoH": {
+      "Front": {
+        "Name": "Divinum Arrow",
+        "Moon": 1,
+        "Type": "Action",
+        "Category": "Offensive",
+        "Keywords": [
+          "Attack",
+          "Spell"
+        ],
+        "Requires": [
+          "Taskmaster's Spike"
+        ],
+        "Target": "1 in any range",
+        "Roll": {
+          "ATT": [
+            "INT"
+          ],
+		  "DIV": true,
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Arcana",
+				"Engineering"
+              ]
+            },
+          ],
+		  "Difficulty": 10,
+          "Successes": {
+            "3": "Deal {half div} [Divinum] {damage}. Add 1 {damage} for each space bwtween you and the target (excluding your spaces). You gain 1{terror},",
+            "0": "You gain 1{terror}."
+          }
+        }
+      },
+      "Back": {
+        "Moon": 2,
+        "Text": [
+          "The Enemy with your Effect token moves by 2 spaces fewer."
+        ],
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}"
+      }
+    ],
+	Recovered Battlesuit, 
+	Burrower-Hunting Gaiters
+	
+	SoL Items 46XX code
+	Ancient Longaxe, 
+	Red Scepter, 
+	Scepter of the Broken Sun, 
+	Servitor’s Heart, 
+	Lurelight Core, 
+	Cultist Robes, 
+	Brill-woven Jackboots, 
+	Shackles of Luminous Flow
