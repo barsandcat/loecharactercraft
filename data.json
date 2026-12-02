@@ -1578,7 +1578,7 @@
       "Keywords": [
         "Lore"
       ],
-      "Effect": "During your Roll: Gain 1 choosen [Keyword]",
+      "Effect": "During your Roll: Gain 1 chosen [Keyword]",
       "Tier": "Basic",
       "Id": 29
     },
@@ -1801,7 +1801,7 @@
     "Penitent's Clogs": {
       "Type": "Feet",
       "DisplayName": "Penitent's Clogs",
-      "Effect": "Druing your Roll: Reduce {en} by 1",
+      "Effect": "During your Roll: Reduce {en} by 1",
       "Tier": "Basic",
       "Id": 54
     },
@@ -2064,7 +2064,7 @@
       "Effect": "Switch places with PM in R4",
       "DisplayName": "Grim Totem"
     },
-    "Locky Bone": {
+    "Lucky Bone": {
       "Id": 85,
       "Type": "Small",
       "Tier": "Uncommon",
@@ -2072,7 +2072,7 @@
         "Pathfinding"
       ],
       "Effect": "During your roll: If you have at least one 12 result, gain 1 brill",
-      "DisplayName": "Locky Bone"
+      "DisplayName": "Lucky Bone"
     },
     "Lucky Wrench": {
       "Id": 86,
@@ -2124,7 +2124,7 @@
       "Effect": "Stabilize all PMs in any range.",
       "DisplayName": "Empowering Incense"
     },
-    "Energigin Brew": {
+    "Energizing Brew": {
       "Id": 91,
       "Type": "Small",
       "Tier": "Rare",
@@ -2132,7 +2132,7 @@
         "Alchemy"
       ],
       "Effect": "Gain 1 Action",
-      "DisplayName": "Energigin Brew"
+      "DisplayName": "Energizing Brew"
     },
     "Focus Band": {
       "Id": 92,
@@ -2176,7 +2176,7 @@
       "Type": "Small",
       "Tier": "Rare",
       "Keywords": [
-        "Aritstry"
+        "Artistry"
       ],
       "Effect": "You and PMs in R2 heal 3{terror}",
       "DisplayName": "Jeweled Ring"
@@ -2401,7 +2401,7 @@
       ],
       "DisplayName": "Hardened Battleplate"
     },
-    "Higer Realm Robes": {
+    "Higher Realm Robes": {
       "Id": 119,
       "Type": "Chest",
       "Tier": "Rare",
@@ -2409,7 +2409,7 @@
         "Lore"
       ],
       "Card": "i23",
-      "DisplayName": "Higer Realm Robes"
+      "DisplayName": "Higher Realm Robes"
     },
     "Moonshroud": {
       "Id": 120,
@@ -2873,14 +2873,14 @@
       "Keywords": [
         "Stealth"
       ],
-      "Effect": "When you move treat your MOB as 5 higer",
+      "Effect": "When you move treat your MOB as 5 higher",
       "DisplayName": "Master Thief's Sneakers"
     },
     "Runner's Boots": {
       "Id": 163,
       "Type": "Feet",
       "Tier": "Uncommon",
-      "Passive": "Treat your MOB as 2 higer",
+      "Passive": "Treat your MOB as 2 higher",
       "DisplayName": "Runner's Boots"
     },
     "Swift Jackboots": {
@@ -5815,7 +5815,7 @@
       },
       "Back": {
         "Moon": 2,
-        "Warning": "Start of your Acitvation: Do not refresh this card, unless you pay 1 {fate}"
+        "Warning": "Start of your Activation: Do not refresh this card, unless you pay 1 {fate}"
       }
     },
     "P02": {
@@ -6066,7 +6066,7 @@
       "Back": {
         "Moon": 2,
         "Text": [
-          "When a Party Memeber in R4 begins their Activation, roll DIV:",
+          "When a Party Member in R4 begins their Activation, roll DIV:",
           "  8+: They gain 1 ATT Boon and heal 2 HP.",
           "  4+: They gain 1 ATT Boon or heal 1 HP"
         ],
@@ -6227,7 +6227,7 @@
       },
       "Back": {
         "Moon": 2,
-        "Warning": "Start of your Activation: Do not refresh thsi card, unless you gain 1 {terror}"
+        "Warning": "Start of your Activation: Do not refresh this card, unless you gain 1 {terror}"
       }
     },
     "P13": {
@@ -7814,7 +7814,7 @@
         "Sun": 2,
         "Moon": 2,
         "Text": [
-          "Gain a Ticking Vestigial Card (O01). Spwan Ticking Vestigial in R1."
+          "Gain a Ticking Vestigial Card (O01). Spawn Ticking Vestigial in R1."
         ],
         "Note": "Start of your Activation: You may choose not to refresh this card.",
         "Warning": "When you refresh this card, discard Ticking Vestigial"
@@ -8061,7 +8061,7 @@
       },
       "Back": {
         "Moon": 4,
-        "Note": "Start of your Acitvation: You may choose not to refresh this card",
+        "Note": "Start of your Activation: You may choose not to refresh this card",
         "Warning": "When you refresh this card, discard Rot Golem"
       }
     },
@@ -8430,7 +8430,7 @@
         "Text": [
           "Party Members support you with 1 die fewer. When you deal {damage} with [Melee], add STR {damage} and gain 1 {terror}"
         ],
-        "Note": "Start of your Acitvation: You may gain 1 {terror} to not refresh this card"
+        "Note": "Start of your Activation: You may gain 1 {terror} to not refresh this card"
       }
     },
     "PP08": {
@@ -9657,7 +9657,7 @@
       },
       "Back": {
         "Moon": 2,
-        "Warning": "Start of your Acitvation: Do not refresh this card unless you pay 1 {fate}"
+        "Warning": "Start of your Activation: Do not refresh this card unless you pay 1 {fate}"
       }
     },
     "S06": {
@@ -9691,7 +9691,7 @@
         }
       },
       "Back": {
-        "Warning": "Start of you Acitvation: Do not refresh this card, unless you pay 1 {fate}"
+        "Warning": "Start of you Activation: Do not refresh this card, unless you pay 1 {fate}"
       }
     },
     "S07": {
@@ -10898,7 +10898,7 @@
             }
           ],
           "Successes": {
-            "1": "Deal {successes} [Light] {damage} ingoring {half div} {armor}"
+            "1": "Deal {successes} [Light] {damage} ignoring {half div} {armor}"
           }
         }
       },
@@ -10960,7 +10960,7 @@
         "Text": [
           "You and PMs roll 1 additional die during all [Melee] [Attacks] against the Enemy with your Effect token"
         ],
-        "Warning": "When you refersh this card, discard your Effect token from the Enemy"
+        "Warning": "When you refresh this card, discard your Effect token from the Enemy"
       }
     },
     "i09": {
@@ -11235,7 +11235,7 @@
     },
     "i18": {
       "Front": {
-        "Name": "Rythm of War",
+        "Name": "Rhythm of War",
         "Moon": 1,
         "Type": "Action",
         "Category": "Support",
@@ -11327,9 +11327,9 @@
         "Moon": 2,
         "Text": [
           "When the Enemy with your Effect token ends their Activation, deal them {damage} equal to the number of markers on this card.",
-          "Then heal a PM in anmy range by the same number."
+          "Then heal a PM in any range by the same number."
         ],
-        "Warning": "When youo refresh this card, discard all markers from this card and the Effect token from the Enemy"
+        "Warning": "When you refresh this card, discard all markers from this card and the Effect token from the Enemy"
       }
     },
     "i21": {
@@ -11362,7 +11362,7 @@
     },
     "i22": {
       "Front": {
-        "Name": "Shap Freeze",
+        "Name": "Snap Freeze",
         "Moon": 1,
         "Type": "Action",
         "Category": "Offensive",
@@ -11403,7 +11403,7 @@
         "Text": [
           "The Enemy with your Effect token moves by 2 spaces fewer."
         ],
-        "Warning": "When you refersh this card, discard your Effect token from the Enemy"
+        "Warning": "When you refresh this card, discard your Effect token from the Enemy"
       }
     },
     "i23": {
@@ -11413,7 +11413,7 @@
         "Type": "Reaction",
         "Category": "Support",
         "Requires": [
-          "Higer Realm Robes"
+          "higher Realm Robes"
         ],
         "Condition": "During a Roll using [Spell]",
         "Target": "Self",
@@ -11586,7 +11586,7 @@
     },
     "i28": {
       "Front": {
-        "Name": "Divine Sacrafice",
+        "Name": "Divine Sacrifice",
         "Sun": 1,
         "Moon": 1,
         "Type": "Action",
@@ -11759,7 +11759,7 @@
         ],
         "Target": "Self",
         "Text": [
-          "Place your Effect toekn in a space in R6 without{danger}"
+          "Place your Effect token in a space in R6 without{danger}"
         ]
       },
       "Back": {
